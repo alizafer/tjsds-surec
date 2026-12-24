@@ -22,7 +22,8 @@ THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 YAZI TİPLERİ (SIL Open Font License 1.1)
 
-Geist, Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+Source Sans 3, Copyright 2010-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+Source Serif 4, Copyright 2014-2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
 Liberation Sans 2.1.5, Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine.
 Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation.
 

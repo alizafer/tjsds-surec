@@ -43,7 +43,7 @@ TJSDS Editorial Tools sayfası araçları `araclar.json` dosyasından okur. O do
 }
 ```
 
-Depoya başka bir ad verirseniz `url` satırındaki `tjsds-surec` bölümünü o adla değiştirin. Kartta görünen sürüm, `index.html` içindeki `<meta name="version" content="1.0.0">` satırından gelir.
+Depoya başka bir ad verirseniz `url` satırındaki `tjsds-surec` bölümünü o adla değiştirin. Kartta görünen sürüm, `index.html` içindeki `<meta name="version" content="1.1.0">` satırından gelir.
 
 ## Kullanım
 

@@ -1,6 +1,6 @@
 /* TJSDS Değerlendirme Süreci aracı — çevrimdışı çalışma için önbellek. Yalnızca aracın kendi dosyalarını önbelleğe alır;
    hiçbir kullanıcı dosyası ağa gönderilmez (sayfa yalnızca bu sitenin kendi dosyalarını ister). */
-const CACHE = 'tjsds-surec-1.0-202612241955';
+const CACHE = 'tjsds-surec-1.1-202612242030';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-64.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
